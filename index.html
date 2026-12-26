@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Museum of Zoological Sciences — a modern, interactive university natural history museum for B.Sc. Biology and Zoology students: protozoa, invertebrates, vertebrates, skeletons, cells, evolution, ecology and QR-linked specimen catalogue.">
+  <title>Museum of Zoological Sciences | College of Biological Sciences</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header at-top" id="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#/" aria-label="Museum of Zoological Sciences — home">
+        <img src="assets/logo.svg" alt="Museum crest">
+        <span class="brand-text">
+          <strong>Museum of Zoological Sciences</strong>
+          <small>College of Biological Sciences</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/foundations" data-nav="foundations">Orientation Hall</a>
+
+        <div class="nav-dropdown">
+          <a href="#/invertebrates" data-nav="invertebrates">Invertebrate Gallery</a>
+          <div class="dropdown-menu" id="inv-dropdown">
+            <a href="#/gallery/protozoa">Protozoa</a>
+            <a href="#/gallery/porifera">Porifera</a>
+            <a href="#/gallery/cnidaria">Cnidaria</a>
+            <a href="#/gallery/ctenophora">Ctenophora</a>
+            <a href="#/gallery/platyhelminthes">Platyhelminthes</a>
+            <a href="#/gallery/nematoda">Nematoda</a>
+            <a href="#/gallery/annelida">Annelida</a>
+            <a href="#/gallery/arthropoda">Arthropoda</a>
+            <a href="#/gallery/mollusca">Mollusca</a>
+            <a href="#/gallery/echinodermata">Echinodermata</a>
+            <a href="#/gallery/hemichordata">Hemichordata</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <a href="#/vertebrates" data-nav="vertebrates">Vertebrate Gallery</a>
+          <div class="dropdown-menu" id="vert-dropdown">
+            <a href="#/gallery/protochordata">Protochordates</a>
+            <a href="#/gallery/pisces">Pisces</a>
+            <a href="#/gallery/amphibia">Amphibia</a>
+            <a href="#/gallery/reptilia">Reptilia</a>
+            <a href="#/gallery/aves">Aves</a>
+            <a href="#/gallery/mammalia">Mammalia</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <a href="#/special" data-nav="special">Special Galleries</a>
+          <div class="dropdown-menu" id="special-dropdown">
+            <a href="#/special/cell-biology">Cell Biology</a>
+            <a href="#/special/evolution">Evolution &amp; Origin of Life</a>
+            <a href="#/special/animal-diversity">Animal Diversity</a>
+            <a href="#/special/comparative-anatomy">Comparative Anatomy</a>
+            <a href="#/special/ecology">Ecology &amp; Biodiversity</a>
+            <a href="#/special/economic-zoology">Economic Zoology</a>
+          </div>
+        </div>
+
+        <a href="#/collection" data-nav="collection">Specimen Collection</a>
+        <a href="#/quiz" data-nav="quiz">Quiz</a>
+        <a href="#/tour" data-nav="tour">Virtual Tour</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-toggle" aria-label="Search specimens" aria-expanded="false" title="Search specimens">⌕</button>
+        <button class="icon-btn" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div class="search-panel" id="search-panel" hidden>
+      <div class="container">
+        <div class="search-wrap">
+          <label class="sr-only" for="global-search">Search specimens by common or scientific name</label>
+          <input type="search" id="global-search" placeholder="Search specimens by common or scientific name…" autocomplete="off">
+          <div class="search-results" id="search-results"></div>
+          <div class="search-hint">Type a common or scientific name, e.g. <em>Amoeba</em>, <em>Naja naja</em>, <em>Mitochondrion</em></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <div class="container section">
+        <h1>Museum of Zoological Sciences</h1>
+        <p>Please enable JavaScript to explore the interactive galleries, specimen catalogue, quizzes and virtual tour.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/logo.svg" alt="">
+            <strong>Museum of Zoological Sciences</strong>
+          </div>
+          <p>College of Biological Sciences · Undergraduate B.Sc. Zoology &amp; Biology Teaching Museum</p>
+          <p>Classifying life, preserving diversity, and inspiring the next generation of zoologists.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#/invertebrates">Invertebrate Gallery</a>
+          <a href="#/vertebrates">Vertebrate Gallery</a>
+          <a href="#/special">Special Biology Galleries</a>
+          <a href="#/collection">Specimen Collection</a>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <a href="#/quiz">Student Quizzes</a>
+          <a href="#/tour">Virtual Museum Tour</a>
+          <a href="#/special/cell-biology">Cell Biology Models</a>
+          <a href="#/special/evolution">Evolution Timeline</a>
+        </div>
+        <div class="footer-col">
+          <h4>Visitor Information</h4>
+          <p>Open for classes &amp; self-guided study</p>
+          <p>QR-linked specimen labels throughout the galleries</p>
+          <p>Ethical sourcing · CITES &amp; Wildlife Protection Act compliant</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Museum of Zoological Sciences · College of Biological Sciences</span>
+        <span>Designed for B.Sc. Zoology / Biology · Photographs courtesy of Wikipedia &amp; Wikimedia Commons</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="specimen-modal" hidden role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="modal-dialog" id="modal-dialog"></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data/core.js"></script>
+  <script src="js/data/invertebrates.js"></script>
+  <script src="js/data/vertebrates.js"></script>
+  <script src="js/data/special.js"></script>
+  <script src="js/data/exhibits.js"></script>
+  <script src="js/vendor/qrcode.min.js"></script>
+  <script src="js/interactives.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
