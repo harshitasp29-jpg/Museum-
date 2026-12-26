@@ -2,6 +2,8 @@
 
 An interactive, offline-capable university zoology museum website built from `Zoology_Museum_Design.md` using plain HTML, CSS and JavaScript (no build step, no framework, no server-side dependencies).
 
+**Live website:** https://harshitasp29-jpg.github.io/Museum-/
+
 ## Run and preview locally
 
 ### Option 1 — Open directly (simplest)
