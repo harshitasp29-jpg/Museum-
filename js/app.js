@@ -442,6 +442,8 @@
               <div class="detail-block"><h4>Habitat &amp; Distribution</h4><p>${esc(s.habitat)}</p></div>
               <div class="detail-block"><h4>Importance (Ecological / Economic / Medical)</h4><p>${esc(s.importance)}</p></div>
               <div class="detail-block"><h4>Educational Information for B.Sc. Students</h4><p>${esc(s.education)}</p></div>
+              ${s.peculiarities ? `<div class="detail-block"><h4>Peculiarities &amp; Field Notes</h4><p>${esc(s.peculiarities)}</p></div>` : ''}
+              ${s.fieldImage ? `<div class="detail-block"><h4>Field Observation Photograph</h4><figure style="margin:0"><img src="${esc(s.fieldImage)}" alt="${esc(s.fieldImageAlt || (s.common + ' field photograph'))}" style="width:100%;max-width:420px;max-height:560px;object-fit:contain;background:#f4efe4;border-radius:10px;border:1px solid #d8cfc0;display:block;margin:0 auto"><figcaption class="image-credit" style="margin-top:8px">${esc(s.fieldImageCaption || 'Field photograph (aligned).')}</figcaption></figure></div>` : ''}
               <div class="detail-block"><h4>Gallery Display</h4><p>${esc(s.display)}</p></div>
               <div class="detail-nav">
                 <a class="btn btn-ghost btn-sm" href="#/specimen/${esc(prev.id)}">← ${esc(prev.common)}</a>
